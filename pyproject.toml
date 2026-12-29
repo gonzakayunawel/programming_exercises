@@ -1,0 +1,18 @@
+[project]
+name = "programming-exercises"
+version = "0.1.0"
+description = "Análisis y exploración de datos con Jupyter Notebooks"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "d3blocks>=2.4.2",
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+    "seaborn>=0.13.2",
+]
+
+[tool.uv]
+package = false

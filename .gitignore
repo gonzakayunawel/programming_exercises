@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Datos (mantiene la estructura de carpetas pero evita subir datasets pesados a Git)
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+!data/processed/
+data/processed/*
+!data/processed/.gitkeep
+
+# Resultados exportados (gráficos, HTML, reportes)
+outputs/*
+!outputs/.gitkeep
+
+# Variables de entorno y archivos del sistema
+.env
+.DS_Store
+Thumbs.db
